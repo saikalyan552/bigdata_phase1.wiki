@@ -4,17 +4,17 @@
 
 ### Team members:
 
-Vytla Sai Kalyan
+**Vytla Sai Kalyan**
 
-student Id:16273044
+student Id:**16273044**
 
-Karumanchi Pranitha Saroj
+**Karumanchi Pranitha Saroj**
 
-student Id:
+student Id:**16273357**
 
-Sushma Sri Surapaneni
+**Sushma Sri Surapaneni**
 
-student Id:
+student Id:**16273359**
 
 ## **APPROACH**
 
@@ -26,9 +26,24 @@ Initially retrieved the data from twitter with keyword "India" using an API call
 
 ### **Step 2:**
 
-Extracted hashtags using command line json processor which is **jq.entits.hashtags[].text sample.JSON > hashtags.txt** and **jq.entits.urls[].text sample.JSON > urlscollection.txt**
+Extracted hashtags and urls using command line json processor which is **jq.entits.hashtags[].text sample.JSON > hashtags.txt** and **jq.entits.urls[].text sample.JSON > urlscollection.txt**
 
 output:[extracted hashtags](https://github.com/saikalyan552/bigdata_phase1/blob/master/phase-1/extract%20hashtags.zip)
+
+### **Step 3:**
+
+Now execute that in hadoop using wordcount program.
+
+output:[hadoop output](https://github.com/saikalyan552/bigdata_phase1/tree/master/phase-1/hadoop%20output)
+
+### **Step 4:**
+
+Then we need to execute in spark, so install scala and run the wordcount program.
+
+Input & output files:[output spark](https://github.com/saikalyan552/bigdata_phase1/tree/master/phase-1/spark%20output)
+
+[Github link](https://github.com/saikalyan552/bigdata_phase1)
+
 
 
 
