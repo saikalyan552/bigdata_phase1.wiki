@@ -26,19 +26,19 @@ First we need to retrieve tweets from twitter for that we used python code in wh
 
 ### **Step 2:**
 
-Now,we extracted hashtags and urls using command line json processor which is **jq.entits.hashtags[].text sample.JSON > hashtags.txt** and **jq.entits.urls[].text sample.JSON > urlscollection.txt**
+Now, We need to extract hashtags and urls using command line json processor which is **jq.entits.hashtags[].text sample.JSON > hashtags.txt** and **jq.entits.urls[].text sample.JSON > urlscollection.txt**
 
 output:[extracted hashtags](https://github.com/saikalyan552/bigdata_phase1/blob/master/phase-1/extract%20hashtags.zip)
 
 ### **Step 3:**
 
-Then we execute  in hadoop using wordcount program.
+Then, we execute that retrieved hashtags and urls in hadoop using wordcount program.
 
 output:[hadoop output](https://github.com/saikalyan552/bigdata_phase1/tree/master/phase-1/hadoop%20output)
 
 ### **Step 4:**
 
-Then we need to execute in spark, so install scala and run the wordcount program.
+Also, we need to execute in spark, so install scala and run the wordcount program.
 
 Input & output files:[output spark](https://github.com/saikalyan552/bigdata_phase1/tree/master/phase-1/spark%20output)
 
