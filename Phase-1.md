@@ -26,7 +26,7 @@ First we need to retrieve tweets from twitter for that we used python code in wh
 
 ### **Step 2:**
 
-Now, We need to extract hashtags and urls using command line json processor which is **jq.entits.hashtags[].text sample.JSON > hashtags.txt** and **jq.entits.urls[].text sample.JSON > urlscollection.txt**
+Now, we need to extract hashtags and urls using command line json processor which is **jq.entits.hashtags[].text sample.JSON > hashtags.txt** and **jq.entits.urls[].text sample.JSON > urlscollection.txt**
 
 output:[extracted hashtags](https://github.com/saikalyan552/bigdata_phase1/blob/master/phase-1/extract%20hashtags.zip)
 
